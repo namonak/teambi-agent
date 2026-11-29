@@ -13,6 +13,7 @@ async function geminiConfig(env, tag) {
 
 test('기본 설정: 모델 이름을 그대로 보고한다', async () => {
   const c = await geminiConfig({}, 'default');
+  assert.equal(c.name, 'gemini', '기동 로그에 프로바이더 이름이 찍혀야 한다');
   assert.equal(c.model, 'gemini-3.5-flash-lite');
   assert.deepEqual(c.notes, [], '기본 상태에서는 경고가 없어야 한다');
 });

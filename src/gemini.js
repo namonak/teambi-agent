@@ -72,7 +72,7 @@ export function status() {
     if (key && raw && raw !== raw.trim()) notes.push(`${key} 값에 공백/개행이 섞여 있어요`);
   }
   if (CONFIG && BASE_URL !== CONFIG.defaultBase) notes.push(`엔드포인트가 재정의됨: ${BASE_URL}`);
-  return { model: MODEL, configured: configured(), hint: setupHint, notes };
+  return { name, model: MODEL, configured: configured(), hint: setupHint, notes };
 }
 
 // 키 미설정 시 채널에 그대로 나가는 안내 문구
