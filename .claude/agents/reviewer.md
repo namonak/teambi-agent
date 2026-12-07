@@ -1,8 +1,8 @@
 ---
 name: reviewer
 description: "코드 리뷰 — 보안/정확성/품질 검토. TRIGGER: 구현+검증 완료 후 리뷰 단계"
-model: opus
-effort: high
+model: claude-opus-5-6
+effort: medium
 tools: Read, Glob, Grep, Bash
 color: yellow
 ---

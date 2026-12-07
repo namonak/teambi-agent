@@ -1,7 +1,7 @@
 ---
 name: test-engineer
 description: "테스트 전략 수립 + 테스트 코드 작성. TRIGGER: 테스트 필요, TDD 요청"
-model: sonnet
+model: claude-opus-5-6
 effort: medium
 tools: Read, Edit, Write, Glob, Grep, Bash
 color: green
