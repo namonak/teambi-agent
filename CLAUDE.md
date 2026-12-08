@@ -1,6 +1,6 @@
 # Claude Code 개발 가이드
 
-> 공통 규칙(Agent Delegation, 커밋 정책, Context DB 등)은 글로벌 설정(`~/.claude/CLAUDE.md`)을 따릅니다.
+> 공통 규칙(커밋 정책, Context DB 등)은 글로벌 설정(`~/.claude/CLAUDE.md`)을 따릅니다.
 > 글로벌 미설치 시: `curl -fsSL https://raw.githubusercontent.com/leonardo204/dotclaude/main/install.sh | bash`
 
 ---
@@ -41,7 +41,6 @@
 - [Hooks](ref-docs/claude/hooks.md) — 5개 자동 실행 Hook 상세
 - [컨벤션](ref-docs/claude/conventions.md) — 커밋, 주석, 로깅 규칙
 - [셋업](ref-docs/claude/setup.md) — 새 환경 초기 설정
-- [Agent Delegation](ref-docs/claude/agent-delegation.md) — 에이전트 위임/파이프라인 상세
 - [SDD 가이드라인](ref-docs/claude/sdd.md) — 스펙 문서 작성/관리 규약
 
 > 프로젝트 스펙은 `specs/`에 작성하고, 하니스 문서(`claude/`)는 건드리지 마세요.
