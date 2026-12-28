@@ -11,6 +11,10 @@ services:
     image: teambi-agent:local
     container_name: teambi-agent
     restart: unless-stopped
+    # 운영 대시보드 표시용 정보
+    labels:
+      ops.name: 장부장
+      ops.url: https://teambi-agent.namonak.dev
     ports:
       - '49877:49877'
     # .env의 값을 컨테이너 환경변수로 주입 (비밀값은 이미지에 넣지 않는다)
